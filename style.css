@@ -1,0 +1,41 @@
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f8f9fb;
+    color: #222;
+}
+header {
+    background-color: #0b203a;
+    color: white;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo {
+    height: 40px;
+}
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+.hero {
+    padding: 60px 20px;
+    text-align: center;
+    background: #e6f0ff;
+}
+main {
+    padding: 40px 20px;
+}
+h1, h2 {
+    color: #0b203a;
+}
+footer {
+    background-color: #0b203a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
